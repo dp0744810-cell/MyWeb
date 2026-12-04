@@ -1,0 +1,6 @@
+{
+  "name": "Shree Beauty Parlour",
+  "description": "Boutique beauty salon in Godhra, Gujarat. 5-star rated personalized hair care, skincare, makeup, and personal beauty services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
